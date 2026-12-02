@@ -1,36 +1,109 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>RawBazar - Premium Indian Spice Exporter | Authentic Spices from Farm to World</title>
-    <meta name="description" content="RawBazar is India's trusted premium spice exporter. We offer authentic turmeric, cumin, cardamom, red chili, and more. 25+ years of excellence, 50+ countries served." />
-    <meta name="author" content="RawBazar" />
-    <meta name="keywords" content="Indian spice exporter, premium spices, turmeric exporter, cumin seeds, cardamom export, wholesale spices, bulk spice supplier" />
-    <link rel="canonical" href="https://rawbazar.com" />
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Raw Bazar — New website coming soon</title>
+  <meta name="description" content="Raw Bazar is getting a new website. Masalas and spices from Pune. Contact us on WhatsApp or email in the meantime." />
+  <meta name="theme-color" content="#F4EADF" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@800&family=Lato:wght@300;400;700&family=Kalam:wght@400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --sand: #F4EADF;       /* page */
+      --sand-deep: #EADBCB;  /* lines, photo backing */
+      --cocoa: #3B2419;      /* text */
+      --cocoa-soft: #6E5446; /* secondary text */
+      --clay: #9E4A30;       /* buttons, Hindi line */
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background: var(--sand);
+      color: var(--cocoa);
+      font-family: "Lato", system-ui, sans-serif;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+    }
+    .wrap { width: min(1200px, 100% - 32px); margin-inline: auto; }
 
-    <meta property="og:title" content="RawBazar - Premium Indian Spice Exporter" />
-    <meta property="og:description" content="Authentic Indian spices from farm to world. 25+ years of export excellence." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://rawbazar.com/favicon.png" />
+    /* Top bar: logo left, contact right */
+    header { padding: 28px 0; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .logo { font-family: "Eczar", Georgia, serif; font-weight: 800; color: var(--clay); font-size: 1.9rem; line-height: .74; letter-spacing: -0.03em; display: inline-flex; flex-direction: column; text-decoration: none; }
+    .logo span + span { padding-left: .32em; }
+    .top-links { display: flex; gap: 24px; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    .top-links a { color: var(--cocoa); text-decoration: none; }
+    .top-links a:hover { color: var(--clay); }
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@RawBazar" />
-    <meta name="twitter:image" content="https://rawbazar.com/favicon.png" />
+    /* Main: text left, photo right, centred vertically between header and footer */
+    main { display: grid; align-items: center; }
+    main .wrap { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; padding: 24px 0 48px; }
+    .eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--clay); margin: 0; }
+    h1 { font-weight: 300; text-transform: uppercase; letter-spacing: .04em; font-size: clamp(2.1rem, 5.2vw, 3.6rem); line-height: 1.1; margin: 18px 0 0; max-width: 14ch; }
+    .hi { font-family: "Kalam", sans-serif; color: var(--clay); font-size: 1.4rem; margin: 18px 0 0; }
+    .lede { color: var(--cocoa-soft); font-size: 1.06rem; line-height: 1.65; margin: 22px 0 0; max-width: 44ch; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .btn { display: inline-block; text-decoration: none; font-weight: 700; font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; padding: 15px 24px; border-radius: 999px; }
+    .btn-primary { background: var(--clay); color: #FBF3EA; }
+    .btn-primary:hover { background: #87391F; }
+    .btn-ghost { color: var(--cocoa); box-shadow: inset 0 0 0 1px rgba(59,36,25,.35); }
+    .btn-ghost:hover { box-shadow: inset 0 0 0 1px var(--cocoa); }
+    a:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Epilogue:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    .photo { margin: 0; background: var(--sand-deep); border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 5; }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" href="/favicon.png" />
-  </head>
+    /* Bottom bar: left and right aligned */
+    footer { border-top: 1px solid var(--sand-deep); padding: 20px 0 24px; font-size: .82rem; color: var(--cocoa-soft); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 24px; }
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    @media (min-width: 860px) {
+      main .wrap { grid-template-columns: 1.1fr 1fr; gap: 72px; padding: 32px 0 64px; }
+      .photo { max-height: 72svh; justify-self: end; width: 100%; }
+    }
+    @media (max-width: 520px) {
+      .top-links { gap: 16px; }
+      .top-links .hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="Raw Bazar"><span aria-hidden="true">Raw</span><span aria-hidden="true">Bazar</span></a>
+      <nav class="top-links" aria-label="Contact">
+        <a href="https://wa.me/917517692934">WhatsApp</a>
+        <a class="hide-sm" href="mailto:rawbazarofficial@gmail.com">Email</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section>
+        <p class="eyebrow">Coming soon</p>
+        <h1>Our new website is on its way</h1>
+        <p class="hi" lang="hi">हमारी मिट्टी से आपकी रसोई तक।</p>
+        <p class="lede">We're building a new home for Raw Bazar, where you'll be able to order our masalas and spices online. Until then, message us to order or for bulk enquiries.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/917517692934">Order on WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:rawbazarofficial@gmail.com">Email us</a>
+        </div>
+      </section>
+      <figure class="photo">
+        <img src="/masalas.webp" alt="Raw Bazar masala boxes and spice jars on a terracotta table" />
+      </figure>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>rawbazarofficial@gmail.com &nbsp;|&nbsp; +91 75176 92934</span>
+    </div>
+  </footer>
+</body>
 </html>
