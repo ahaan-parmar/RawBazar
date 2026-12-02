@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Eczar:wght@800&family=Lato:wght@300;400;700&family=Kalam:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Kalam:wght@400&display=swap" rel="stylesheet" />
   <style>
     :root {
       --sand: #F4EADF;       /* page */
@@ -33,8 +33,9 @@
     /* Top bar: logo left, contact right */
     header { padding: 28px 0; }
     header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .logo { font-family: "Eczar", Georgia, serif; font-weight: 800; color: var(--clay); font-size: 1.9rem; line-height: .74; letter-spacing: -0.03em; display: inline-flex; flex-direction: column; text-decoration: none; }
-    .logo span + span { padding-left: .32em; }
+    .logo { display: inline-block; line-height: 0; }
+    .logo img { width: 132px; height: auto; }
+    @media (min-width: 860px) { .logo img { width: 156px; } }
     .top-links { display: flex; gap: 24px; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
     .top-links a { color: var(--cocoa); text-decoration: none; }
     .top-links a:hover { color: var(--clay); }
@@ -74,8 +75,9 @@
 <body>
   <header>
     <div class="wrap">
-      <a class="logo" href="/" aria-label="Raw Bazar"><span aria-hidden="true">Raw</span><span aria-hidden="true">Bazar</span></a>
+      <a class="logo" href="/"><img src="/logo.png" width="640" height="321" alt="Raw Bazaar" /></a>
       <nav class="top-links" aria-label="Contact">
+        <a href="https://instagram.com/rawbazarofficial" target="_blank" rel="noopener">Instagram</a>
         <a href="mailto:rawbazarofficial@gmail.com">Email us</a>
       </nav>
     </div>
@@ -87,9 +89,10 @@
         <p class="eyebrow">Coming soon</p>
         <h1>Our new website is on its way</h1>
         <p class="hi" lang="hi">हमारी मिट्टी से आपकी रसोई तक।</p>
-        <p class="lede">We're building a new home for Raw Bazar, where you'll be able to order our masalas and spices online. Until then, email us to order or for bulk enquiries.</p>
+        <p class="lede">We're building a new home for Raw Bazar, where you'll be able to order our masalas and spices online. Until then, email us to order or for bulk enquiries, and follow along on Instagram.</p>
         <div class="actions">
           <a class="btn btn-primary" href="mailto:rawbazarofficial@gmail.com">Email us</a>
+          <a class="btn btn-ghost" href="https://instagram.com/rawbazarofficial" target="_blank" rel="noopener">Follow on Instagram</a>
         </div>
       </section>
       <figure class="photo">
@@ -100,7 +103,7 @@
 
   <footer>
     <div class="wrap">
-      <span>rawbazarofficial@gmail.com</span>
+      <span>rawbazarofficial@gmail.com &nbsp;|&nbsp; @rawbazarofficial</span>
     </div>
   </footer>
 </body>
